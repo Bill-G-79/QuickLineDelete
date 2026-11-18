@@ -1,0 +1,9 @@
+{
+  "id": "quick-line-delete",
+  "name": "QuickLineDelete",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Adds a delete button to the active editor line.",
+  "author": "Bill",
+  "isDesktopOnly": false
+}
