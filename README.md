@@ -2,4 +2,4 @@
 
 An Obsidian plugin that adds a circular delete button to the right side of the active editor line. Clicking it deletes that line.
 
-Vibe coded with GitHub Copilot.
+Agentic coded with GitHub Copilot.
